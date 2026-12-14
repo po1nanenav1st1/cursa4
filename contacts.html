@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <script src="/js/menupag.js"></script>
+    <script src="/js/reviewpag.js"></script>
+    <link rel="stylesheet" href="/css/modal.css">
+    <script src="/js/auth.js" defer></script>
+    <script src="/js/modal.js" defer></script>
+    <script src="/js/index.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logoNavButton">
+            <img src="/images/Ramen no Jutsu.svg" width="180px" height="34px" alt="лого">
+            <div class="nav">
+                <a href="index.html">
+                    <p class="navtext">Главная</p>
+                </a>
+                <a href="#menu">
+                    <p class="navtext">Меню</p>
+                </a>
+                <a href="gallery.html">
+                    <p class="navtext">Галерея</p>
+                </a>
+                <a href="contacts.html">
+                    <p class="navtext">Контакты</p>
+                </a>
+                <div class="boking">
+                    <button class="bookingText" onclick="document.location='booking.html'">Забронировать</button>
+                </div>
+            </div>
+            <a href="profile.html" id="prof">
+                <img src="/images/Group.png" width="32px" alt="профиль">
+            </a>
+        </div>
+        <hr>
+        </hr>
+    </header>
+    <div class="contacts">
+        <div class="hpCont">
+            <div class="headerCont">
+                <p id="neon">контакты</p>
+                <div class="datas">
+                    <div class="dataGroup">
+                        <img src="/images/Group 107.svg" width="56px" id="icon">
+                        <p class="dataText">+7 909 700 75 44</p>
+                    </div>
+                    <div class="dataGroup">
+                        <img src="/images/Group 108.svg" width="56px" id="icon">
+                        <p class="dataText">ramennojutsu@mail.ru</p>
+                    </div>
+                    <div class="dataGroup">
+                        <img src="/images/Group 109.svg" width="56px" id="icon">
+                        <p class="dataText">г. Оренбург ул. Чкалова д. 11</p>
+                    </div>
+                </div>
+            </div>
+            <div class="photoCont">
+                <img src="/images/Spread (9).svg" id="nasa">
+                <img src="/images/Spread (10).svg" id="nasa">
+            </div>
+        </div>
+        <div class="buttons">
+            <div class="boking1">
+                <button class="bookingText1" onclick="document.location='booking.html'">Забронировать столик</button>
+            </div>
+            <a href="https://yandex.com/maps/-/CXFbVJiU">
+                <button class="bookingText2">Проложить маршрут</button>
+            </a>
+        </div>
+    </div>
+    <hr>
+    </hr>
+    <footer>
+        <img src="/images/Ramen no Jutsu.svg" alt="лого" width="270px">
+    </footer>
+
+</body>
+<div class="modal-overlay"></div>
+<div class="modal_auth" id="modal-auth">
+    <button class="modal-close" data-close-modal>×</button>
+    <div class="macontent">
+        <p class="headerA">снова в строю</p>
+        <form class="fields" novalidate>
+            <div class="nameField">
+                <label class="fieldText" for="auth-phone">Номер:</label>
+                <input class="fieldCon" id="auth-phone" name="phone" type="text" inputmode="numeric"
+                    placeholder="+79123456789" required>
+            </div>
+            <div class="nameField">
+                <label class="fieldText1" for="auth-pass">Пароль:</label>
+                <div class="fieldWrap">
+                    <input class="fieldCon" id="auth-pass" name="password" type="password" placeholder="••••••••"
+                        required>
+                    <button type="button" class="pass-toggle" data-toggle-pass>👁</button>
+                </div>
+            </div>
+            <p class="form-error" data-auth-error></p>
+        </form>
+        <div class="buttonMot">
+            <button class="signin" type="button">Войти</button>
+            <p class="motiv">Еще не с нами?
+                <a href="#" data-switch-modal="reg"><strong class="other"> Присоединяйтесь!</strong></a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="modal_reg" id="modal-reg">
+    <button class="modal-close" data-close-modal>×</button>
+    <div class="macontent1">
+        <p class="headerB">Стань частью Конохи</p>
+        <form class="fields" novalidate>
+            <div class="nameField">
+                <label class="fieldText2" for="reg-login">Логин:</label>
+                <input class="fieldCon" id="reg-login" name="login" type="text" placeholder="Ваш логин" required>
+            </div>
+            <div class="nameField">
+                <label class="fieldText" for="reg-phone">Номер:</label>
+                <input class="fieldCon" id="reg-phone" name="phone" type="text" inputmode="numeric"
+                    placeholder="+79123456789" required>
+            </div>
+            <div class="nameField">
+                <label class="fieldText1" for="reg-pass">Пароль:</label>
+                <div class="fieldWrap">
+                    <input class="fieldCon" id="reg-pass" name="password" type="password" placeholder="••••••••"
+                        required>
+                    <button type="button" class="pass-toggle" data-toggle-pass>👁</button>
+                </div>
+            </div>
+            <p class="form-error" data-reg-error></p>
+        </form>
+        <div class="buttonMot">
+            <button class="signup" type="button">Зарегистрироваться</button>
+            <p class="motiv">Уже знакомы?
+                <a href="#" data-switch-modal="auth"><strong class="other"> Входите!</strong></a>
+            </p>
+        </div>
+    </div>
+</div>
+
+</html>
